@@ -41,3 +41,4 @@ the session took.
 | 2026-11-26 | v0.49.0 | v0.49.1 | green | changed | anachrony 12 ms, ccg-example 96086 ms, lorcana-palace-heist 95030 ms, sample-harbour 33347 ms | 259 s | auto-bumped |
 | 2026-11-27 | v0.49.1 | v0.50.0 | green | changed | anachrony 17 ms, ccg-example 116153 ms, galactic-cruise 2 ms, lorcana-palace-heist 105630 ms, sample-harbour 32191 ms | 435 s | auto-bumped |
 | 2026-11-28 | v0.50.0 | v0.51.2 | green | changed | anachrony 15 ms, ccg-example 71315 ms, galactic-cruise 2 ms, lorcana-palace-heist 60105 ms, sample-harbour 19165 ms | 183 s | auto-bumped |
+| 2026-11-30 | v0.51.2 | v0.52.0 | green | changed | anachrony 11 ms, ccg-example 64563 ms, galactic-cruise 2 ms, lorcana-palace-heist 64636 ms, sample-harbour 20489 ms | 191 s | auto-bumped |
