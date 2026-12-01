@@ -2,17 +2,17 @@
 # `tools/fetch-solidcraft.sh` downloads the CLI and checks it against the release's SHA256SUMS.txt.
 [solidcraft]
 repo = "tangency-labs/solidcraft"
-tag = "v0.52.0"
-asset = "solidcraft-cli-0.52.0-macos-universal.zip"
-sha256 = "0072c87c87d6358d246c731ad114860d1529199c925e31268f3b0da6709a25ad"
+tag = "v0.53.0"
+asset = "solidcraft-cli-0.53.0-macos-universal.zip"
+sha256 = "8d3fa145a293f96ba8fd6a7220b97d41a1924cb4bea50bf5465f94409a67ab5d"
 # Path of the binary inside upstream/<tag>/cli/ once unzipped.
-binary = "solidcraft-cli-0.52.0-macos-universal/solidcraft-cli"
+binary = "solidcraft-cli-0.53.0-macos-universal/solidcraft-cli"
 # Windows x64: the CLI comes inside the portable desktop package
 # (tools/fetch-solidcraft.ps1 fetches it; the server picks windows_binary on Windows).
-windows_asset = "solidcraft-0.52.0-windows-x64-portable.zip"
-windows_sha256 = "f994c8b452f05cfb56569765ef3074c953f01b21260301d7944c1ca995ba04da"
-windows_binary = "solidcraft-0.52.0-windows-x64-portable/solidcraft-cli.exe"
+windows_asset = "solidcraft-0.53.0-windows-x64-portable.zip"
+windows_sha256 = "b99bf2cef63e0e470a744bfe297e3b4ef3279ea6df1148838f4739b295841d27"
+windows_binary = "solidcraft-0.53.0-windows-x64-portable/solidcraft-cli.exe"
 # SolidCraft's web app at the same tag, served at /solidcraft/ for "Edit in SolidCraft".
 # Unzipped into upstream/<tag>/web/; the app is in its solidcraft-web-<ver>/ folder.
-web_asset = "solidcraft-web-0.52.0.zip"
-web_sha256 = "4908c2cb4408e8f2a626b5b2781a96e7726c42eb74ae292c63be3f5105d961da"
+web_asset = "solidcraft-web-0.53.0.zip"
+web_sha256 = "1b32b57474ad5e8daff52c4bae56f0624695e75ddf42bf2be449e5a41a112b9e"
